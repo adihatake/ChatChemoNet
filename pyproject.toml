@@ -1,0 +1,29 @@
+[project]
+name = "chatchemonet"
+version = "0.1.0"
+description = "An Encoder-LLM model for chemotherapy-related cardiotoxicity prediction"
+readme = "README.md"
+authors = [
+    { name = "Adrian Balajadia (github: adihatake)", email = "adrian.balajadia@ucalgary.ca" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb==1.5.2",
+    "fastparquet==2026.5.0",
+    "ipykernel==7.2.0",
+    "matplotlib==3.10.8",
+    "numpy==1.26.4",
+    "pandas==2.3.3",
+    "pyarrow==24.0.0",
+    "rich==14.2.0",
+    "scikit-learn==1.7.2",
+    "scipy==1.15.3",
+    "tqdm==4.67.0",
+]
+
+[project.scripts]
+chatchemonet = "chatchemonet:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
